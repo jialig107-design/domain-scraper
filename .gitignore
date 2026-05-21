@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Chrome profile & runtime data
+data/chrome_profile/
+data/chrome_retry_*/
+data/round_*/
+
+# Sensitive
+.env
+credentials.json
+
+# Jupyter
+.ipynb_checkpoints/
